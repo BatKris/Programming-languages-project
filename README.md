@@ -35,4 +35,4 @@ To use the app:
 
 ## UML diagram of class relations
 
-![UML diagram](/UML diagram/FootballTransferDiagram.png)
+![UML diagram](./UML%20diagram/FootballTransferDiagram.png)
