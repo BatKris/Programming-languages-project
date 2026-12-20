@@ -1,0 +1,5 @@
+#TMM_STATE_V2
+1|AVAILABLE|8.00|Ivan Petrov|Forward|24|Levski|12|4|22
+2|AVAILABLE|8.00|Georgi Dimitrov|MF|27|CSKA|5|9|25
+3|AVAILABLE|8.00|Stefan Kolev|Defender|30|Ludogorets|2|1|28
+4|AVAILABLE|8.00|Martin Todorov|FW|19|Sayana|3|2|14

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "FootballTransfer\\x64\\Debug\\Player.cpp.obj.dt.obj",
+            "outputs": [
+                "FootballTransfer\\x64\\Debug\\Player.cpp.obj.dt.module.json",
+                "FootballTransfer\\x64\\Debug\\Player.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

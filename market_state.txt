@@ -1,0 +1,5 @@
+#TMM_STATE_V2
+NEXT_ID=3
+COUNT=2
+1|AVAILABLE|8.00|Gibo|Goalkeeper|30|Sayana|0|0|0
+2|AVAILABLE|50.00|Kotaracheto|Defender|32|Sayana|0|5|5

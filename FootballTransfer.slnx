@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FootballTransfer.vcxproj" Id="46e63517-006e-4265-8501-5d67eadb9a1b" />
+</Solution>

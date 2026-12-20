@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\krisc\\desktop\\footballtransfer\\marketitem.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\krisc\\desktop\\footballtransfer\\marketitem.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
